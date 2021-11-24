@@ -1,6 +1,6 @@
 # SEEDPOD Wiki Menu
 * [Home][home]
-* [Initial Explination][initexp]
+* [What does SEEDPOD do?][initexp]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
