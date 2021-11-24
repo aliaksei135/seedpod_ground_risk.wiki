@@ -5,6 +5,6 @@
 * [User manual][usermanual]
 
 [home]: https://github.com/aliaksei135/seedpod_ground_risk/wiki
-[initexp] https://github.com/aliaksei135/seedpod_ground_risk/wiki/What-does-SEEDPOD-do%3F
+[initexp]: https://github.com/aliaksei135/seedpod_ground_risk/wiki/What-does-SEEDPOD-do%3F
 [techdocs]: https://github.com/aliaksei135/seedpod_ground_risk/wiki
 [usermanual]: https://github.com/aliaksei135/seedpod_ground_risk/wiki
