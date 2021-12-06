@@ -1,10 +1,9 @@
 # Why Does SEEDPOD Exist?
 
 ### Current State of UAV Risk Analysis
-* Case by case basis
-* Not performed for anything under 25kg or in LoS (line of sight)
+* Case by case basis for "Specific" and above categories of operation
 
 ### Future Potential for UAV Risk Analysis:
-* Acceptable Risk Threshold set
+* Acceptable Risk Threshold set by authority
 * Path risk analysed and optimised
-* Go / No Go
+* Go / No Go determined
