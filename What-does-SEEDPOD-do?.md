@@ -2,5 +2,4 @@ SEEDPOD's end goal is to provide a better framework for calculating the ground r
 
 Utilising census data, transient road data and aircraft characteristics, SEEDPOD can calculate the ground risk that UAS poses to humans on the ground. As the data is transient and does take into account where people are during the day and at night, the fatality risk changes with time. This has significant effects on routes based on whether they are flown at night and over the weekend, where a higher percentage of people are at home, or during a busy day, where more people will be at work or school. The aircraft data is used to calculate 'risk cones', i.e. the maximum distance that the aircraft could travel if it had an engine or communication failure.
 
-![Example of risk map over Southampton](https://github.com/Zach10a/seedpod_ground_risk/tree/image_storage/static_data/wiki_images/graph_vs_sat.png)
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+![Example of risk map over Southampton](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/Example_route_analysis.jpg)
