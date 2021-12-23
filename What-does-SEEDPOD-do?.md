@@ -8,3 +8,4 @@ _Example of a Risk Map over Southampton._
 In the above picture, areas of high risk are highlighted and annotated. Note that the maps are transient, with areas of high population density during the day (e.g. The Southampton General Hospital) having a lesser overflight risk at night. The 'dissipation' of risk that can be seen during the evening and nighttime risk maps is due to the population overwhelmingly returning to suburban and residential areas. This data can be seen more clearly below.
 
 ![Temporal population data](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/temporal_location_graph.jpg)
+_Temporal population data used to calculate potential strike risk_
