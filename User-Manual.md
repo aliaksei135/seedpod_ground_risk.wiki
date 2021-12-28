@@ -4,10 +4,9 @@ _Most recent update: 28/12/2021_
 ## Examples
 Two examples of using SEEDPOD and the general workflow to be followed are provided elsewhere in this wiki. These examples will be referenced in this user manual.
 
-Example 1:[link 1]
+Example 1: https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-1
 
-Example 2:[link 2]
-
+Example 2: https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-2
 
 # Main Window
 
