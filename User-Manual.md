@@ -34,3 +34,8 @@ _Figure 2: The Add Aircraft menu._
 ![aircraft data ](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/show_ac_data_menu.png)
 
 _Figure 3: The Aircraft Data window._
+
+### Help: 
+
+**About App** will show the following information: https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/README.md
+**About Static Data** will show the following information: https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/DATA_SOURCES.md
