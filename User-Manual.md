@@ -1,1 +1,36 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue sagittis neque. Nulla eget auctor mauris. Phasellus nec placerat massa. Nam lobortis maximus tellus id sagittis. Sed sagittis vestibulum lorem vel accumsan. Integer semper, dui sed tempus tincidunt, nibh lacus pellentesque eros, vel congue mauris quam at purus. Fusce vitae quam vel nisl maximus lacinia semper ut elit. Suspendisse a vulputate urna, vitae vulputate leo. Pellentesque neque quam, interdum ac mattis et, efficitur non magna.
+_Most recent update: 28/12/2021_
+# Workflow 
+
+## Examples
+Two examples of using SEEDPOD and the general workflow to be followed are provided elsewhere in this wiki. These examples will be referenced in this user manual.
+
+Example 1:[link 1]
+
+Example 2:[link 2]
+
+
+# Main Window
+
+![Main window](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/initial_screen.JPG)
+_Figure 1: Main window of the SEEDPOD software._
+
+This is the main window as seen when you load up SEEDPOD for the first time. The menu at the top has 4 items: 
+
+### File:
+At the moment the **Import** button is not in use. The **Export .png** button will export a .png picture file of the current main window state to a location of the users choice. 
+
+### Edit:
+Not currently in use.
+
+### Aircraft:
+The **Add Aircraft** button will produce the menu found in Figure 2. This menu enables the user to define a new aircraft with their own parameters, which will then be saved in the https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/aircraft_list.json file. This file will be overwritten when the user adds a new aircraft, meaning that the aircraft saved on the user's local copy of SEEDPOD will be saved permanently. If their software is updated, they will have to re-define these aircraft as their aircraft_list.json file will be overwritten.
+
+Figure 3 shows the data window the shows when an aircraft is chosen.
+
+![Add aircraft menu](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/add_new_aircraft_menu.png)
+
+_Figure 2: The Add Aircraft menu._
+
+![aircraft data ](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/show_ac_data_menu.png)
+
+_Figure 3: The Aircraft Data window._
