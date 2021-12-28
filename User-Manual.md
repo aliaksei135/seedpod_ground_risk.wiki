@@ -23,9 +23,9 @@ At the moment the **Import** button is not in use. The **Export .png** button wi
 Not currently in use.
 
 ### Aircraft:
-The **Add Aircraft** button will produce the menu found in Figure 2. This menu enables the user to define a new aircraft with their own parameters, which will then be saved in the https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/aircraft_list.json file. This file will be overwritten when the user adds a new aircraft, meaning that the aircraft saved on the user's local copy of SEEDPOD will be saved permanently. If their software is updated, they will have to re-define these aircraft as their aircraft_list.json file will be overwritten.
+The **Add Aircraft** button will produce the menu found in Figure 2. This menu enables the user to define a new aircraft with their own parameters, which will then be saved in the https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/aircraft_list.json file. This file will be overwritten when the user adds a new aircraft, meaning that the aircraft saved on the user's local copy of SEEDPOD will be saved permanently. If their software is updated, they will have to re-define these aircraft as their aircraft_list.json file will be overwritten. It should be noted the software will not allow the user to replicate a saved aircraft's name and save it, as the name is used as a unique identification reference in the codebase. If a name is attempted to be replicated, the aircraft will instead be saved in the format original_name(1). E.g. If a user tries to save an aircraft named SPOTTER, it will be saved as SPOTTER(1).
 
-Figure 3 shows the data window the shows when an aircraft is chosen.
+Figure 3 shows the data window the shows when an aircraft is chosen in the **Show Aircraft Data** menu. This will display the parameters for the chosen aircraft to the user.
 
 ![Add aircraft menu](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/add_new_aircraft_menu.png)
 
