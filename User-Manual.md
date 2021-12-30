@@ -1,4 +1,4 @@
-_Most recent update: 28/12/2021_
+_Most recent update: 30/12/2021_
 # Workflow 
 
 ## Examples
@@ -47,9 +47,17 @@ Below the main menu bar is a time slider bar. This allows you to change the time
 
 ## Layer List (Left)
 
-The layer list contains a list of layers that will be generated when the generate button is pressed next. Each one will have the name of the layer displayed. Layer widgets can be dragged about or right-clicked, which will produce a list of options dependant on its layer type. All of the layers will have the ability to be deleted, however, some have other options in their menu. A Pathfinding layer, for example, will allow the user to produce a .geojson file of their route or show the path analysis window for that path. An example of this window, which displays a graph of Fatality Risk vs Distance and some risk figures for that path, can be found below in figure 4.
+The layer list contains a list of layers that will be generated when the generate button is pressed next. Each one will have the name of the layer displayed. Layer widgets can be dragged about or right-clicked, which will produce a list of options dependant on its layer type. All of the layers will have the ability to be deleted, however, some have other options in their menu. A Pathfinding layer, for example, will allow the user to produce a .geojson file of their route or show the path analysis window for that path. An example of this window, which displays a graph of Fatality Risk vs Distance and some risk figures for that path, can be found below in Figure 4.
 
 It is important to note that when producing the risk map, pathfinding layers will use the data layer that corresponds to its specific aircraft. However, to avoid multiple data layers being shown on the map only the top data layer on the list at the moment of generation will be displayed. 
 
 ![Example path analysis window](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/Example_route_analysis.jpg)
 _Figure 4: Example path analysis window._
+
+## Map (Right)
+
+The map is fully movable and zoomable. It will display map tiles as the base and will overlay the data layers and pathfinding layers on top. When Generating the map, the edges of the map shown on the screen at the time will be used to determine the size of data layer tile produced. 
+
+## Progress and Status Bar
+
+The Progress Bar will show the progress of data and pathfinding generation. The Status Bar will show any important messages not given on the Command Line.
