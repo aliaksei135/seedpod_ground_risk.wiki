@@ -4,7 +4,7 @@ _Everything in the below workflow example is fictional and has no bearing on any
 
 
 ## Mission
-In order to facilitate an increase in the distribution of vital medical supplies, drones have now been cleared to take medical supplies between different medical institutions over populated areas. SEEDPOD is to be used to find the optimum routes between these destinations and inform the relevant authorities as to the Ground Fatality Risk of these routes. 
+In order to facilitate an increase in the distribution of vital medical supplies, drones have now been cleared to take medical supplies between different medical institutions over populated areas. SEEDPOD is to be used to find the optimum route between these destinations and inform the relevant authorities as to the Ground Fatality Risk of this route. 
 
 
 ## Parameters
