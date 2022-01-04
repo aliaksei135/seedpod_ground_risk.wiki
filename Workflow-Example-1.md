@@ -10,7 +10,7 @@ The aircraft parameters being used for this transportation is the Soton UAV SPOT
 
 For this route, the UAV will be transporting vital and urgent medicines with the [Blackfield Health Centre](https://www.redandgreenpractice.co.uk/) (SO45 1XA) and the [Southampton General Hospital](https://www.uhs.nhs.uk/for-visitors/southampton-general-hospital) (SO16 6YD) being the start and end points respectively.  
 
-The maximum Fatality Risk should be kept below 1e-8 fatalities-per-hour as much as possible (this parameter is used in the &Theta;* Algorithm).
+The maximum Fatality Risk should be kept below 1e-7 fatalities-per-hour as much as possible (this parameter is used in the &Theta;* Algorithm).
 
 # Setup
 
@@ -43,7 +43,7 @@ As stated in the parameters, we will be using the pre-defined SPOTTER aircraft t
 _Figure 3: SPOTTER aircraft data._
 
 ### Other Parameters
-Wind Speed and Direction will be set to 0kts and 000&deg;. As seen in the parameters section, the Risk Threshold will be set to 1e-8.
+Wind Speed and Direction will be set to 0kts and 000&deg;. As seen in the parameters section, the Risk Threshold will be set to 1e-7.
 
 ### Completed Layer Page
 
@@ -52,5 +52,18 @@ With all the above parameters set, the window will now look like the one in Figu
 ![wf1 completed pf add layer page](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/wf1_complete_pf_layer.png)
 
 _Figure 4: Completed pathfinding layer window._
+
+# Generation
+
+Once the **Finish** button on that window has been pressed, the layer will be added to the layer list on the left of the main window. At this point we are going to **delete the initial Fatality Layer** that was there when we loaded up the program. This layer was just acting as a placeholder and needs to be deleted before generation. To delete a layer, right-click on it and hit the **Delete** button.
+
+### Setting Map Borders
+
+The movable map should now be positioned to the size of data layer you want to generate. We obviously want to include both the start and endpoints, however, there needs to also be some space for the algorithm to 'manoeuvre' and potentially find alternate paths that may not be direct. An example of this can be found below in Figure 5, where the start and endpoints have been artificially added post-screenshot.
+
+![Wf1 ungened](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/wf1_map_ungen.png)
+_Figure 5: Ungenerated Moving Map with the start and endpoint annotated._
+
+
 
 
