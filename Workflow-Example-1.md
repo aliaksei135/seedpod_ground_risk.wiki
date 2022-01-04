@@ -40,6 +40,7 @@ _N.B. The pathfinding algorithms are currently going through a rewrite. This pag
 As stated in the parameters, we will be using the pre-defined SPOTTER aircraft that can be chosen from the dropdown list. The parameters for this aircraft are shown below in Figure 3.
 
 ![SPOTTER Data](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/show_ac_data_menu.png)
+
 _Figure 3: SPOTTER aircraft data._
 
 ### Other Parameters
@@ -63,6 +64,18 @@ The movable map should now be positioned to the size of data layer you want to g
 
 ![Wf1 ungened](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/wf1_map_ungen.png)
 _Figure 5: Ungenerated Moving Map with the start and endpoint annotated._
+
+## Press **Generate**
+
+The process of generation took around 30 seconds, and its progress can be monitored with the Progress Bar at the bottom of the page. The software will automatically create a data layer that corresponds to the aircraft chosen in the pathfinding layer. Figure 6 shows the generated data layer and path. Figure 7 shows just the data and path layer, with the 'crosshair' tool being used to also display the coordinates and Fatality Risk at any point on the layer.
+
+![init wf1 gen map](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/wf1_map_init_gen.png)
+_Figure 6: Initial post-generation window.
+
+![Zoomed Data and Path](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/wf1_map_zoomed.png)
+
+_Figure 7: Zoomed in feature of the data and path._
+
 
 
 
