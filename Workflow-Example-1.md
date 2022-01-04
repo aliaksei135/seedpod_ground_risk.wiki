@@ -45,5 +45,12 @@ _Figure 3: SPOTTER aircraft data._
 ### Other Parameters
 Wind Speed and Direction will be set to 0kts and 000&deg;. As seen in the parameters section, the Risk Threshold will be set to 1e-8.
 
+### Completed Layer Page
+
 With all the above parameters set, the window will now look like the one in Figure 4.
+
 ![wf1 completed pf add layer page](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/wf1_complete_pf_layer.png)
+
+_Figure 4: Completed pathfinding layer window._
+
+
