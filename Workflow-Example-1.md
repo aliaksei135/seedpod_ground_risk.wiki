@@ -10,7 +10,7 @@ The aircraft parameters being used for this transportation is the Soton UAV SPOT
 
 For this route, the UAV will be transporting vital and urgent medicines with the [Blackfield Health Centre](https://www.redandgreenpractice.co.uk/) (SO45 1XA) and the [Southampton General Hospital](https://www.uhs.nhs.uk/for-visitors/southampton-general-hospital) (SO16 6YD) being the start and end points respectively.  
 
-The maximum Fatality Risk should be kept below 1e-8 fatalities-per-hour as much as possible (this parameter is used in the Theta* Algorithm).
+The maximum Fatality Risk should be kept below 1e-8 fatalities-per-hour as much as possible (this parameter is used in the &Theta;* Algorithm).
 
 # Setup
 
@@ -30,5 +30,17 @@ As we know the point of the SGH, press the **Map** button adjacent to the end co
 
 _Figure 2: Choosing an endpoint on the map._
 
+### Algorithm
 
+Considering that we have been given a threshold risk value, &Theta;* (pronounced Theta Star) is the algorithm that fits best. 
 
+_N.B. The pathfinding algorithms are currently going through a rewrite. This page will be updated when a new version with this new system is released._
+
+### Aircraft
+As stated in the parameters, we will be using the pre-defined SPOTTER aircraft that can be chosen from the dropdown list. The parameters for this aircraft are shown below in Figure 3.
+
+![SPOTTER Data](https://github.com/Zach10a/seedpod_ground_risk/blob/image_storage/static_data/wiki_images/show_ac_data_menu.png)
+_Figure 3: SPOTTER aircraft data._
+
+### Other Parameters
+Wind Speed and Direction will be set to 0kts and 000&deg;
