@@ -2,11 +2,11 @@ _Most recent update: 30/12/2021_
 # Workflow 
 
 ## Examples
-Two examples of using SEEDPOD and the general workflow to be followed are provided elsewhere in this wiki. These examples will be referenced in this user manual.
+Two use cases of SEEDPOD and the general workflow to be followed are provided elsewhere in this wiki. These examples will be referenced in this user manual.
 
-[Example 1](https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-1)
+[Use Case 1](https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-1)
 
-[Example 2](https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-2)
+[Use Case 2](https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-2)
 
 # Main Window
 
