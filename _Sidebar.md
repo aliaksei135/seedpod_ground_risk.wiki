@@ -10,5 +10,5 @@
 [initexp]: https://github.com/aliaksei135/seedpod_ground_risk/wiki/What-does-SEEDPOD-do%3F
 [techdocs]: https://github.com/aliaksei135/seedpod_ground_risk/wiki/Technical-Documentation
 [usermanual]: https://github.com/aliaksei135/seedpod_ground_risk/wiki/User-Manual
-[wfex1]: https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-1
+[wfex1]: https://github.com/aliaksei135/seedpod_ground_risk/wiki/Use-Case-1
 [wfex2]: https://github.com/aliaksei135/seedpod_ground_risk/wiki/Workflow-Example-2
